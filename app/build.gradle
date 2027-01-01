@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+  namespace 'com.sorbet.iconpack'
+  compileSdk 34
+  defaultConfig { applicationId 'com.sorbet.iconpack'; minSdk 26; targetSdk 34; versionCode((findProperty('testVersion') ?: '52') as int); versionName findProperty('testVersion') ? 'test' : '5.32'
+    buildConfigField 'String', 'UPDATES', '"' + (findProperty('testUpdates') ?: 'https://github.com/KajaLabs/sorbet-icon-pack/releases/latest/download/') + '"'
+    buildConfigField 'String', 'ISSUES', '"https://github.com/KajaLabs/sorbet-icon-pack/issues/new"' }
+  buildFeatures { buildConfig true }
+  // Releases use a private debug.keystore. Without it, Android's own debug key signs the app, which then can't update a release.
+  signingConfigs { debug { def key = rootProject.file('debug.keystore'); if (key.exists()) { storeFile key; storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android' } } }
+  buildTypes { release { signingConfig signingConfigs.debug; minifyEnabled false } }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  testOptions { unitTests { includeAndroidResources = true; all { maxParallelForks = 2; maxHeapSize = '2g'; systemProperty 'java.io.tmpdir', layout.buildDirectory.dir('tmp/shots').get().asFile.path; doFirst { layout.buildDirectory.dir('tmp/shots').get().asFile.mkdirs() } } } }
+  sourceSets.main.res.srcDir rootProject.file('library/res')
+  sourceSets.main.assets.srcDir layout.buildDirectory.dir('template')
+}
+// The empty pack travels inside the app as an asset.
+def template = tasks.register('template', Copy) {
+  dependsOn ':custom:assembleDebug'
+  from(project(':custom').layout.buildDirectory.file('outputs/apk/debug/custom-debug.apk')) { rename { 'template.apk' } }
+  into layout.buildDirectory.dir('template')
+}
+tasks.configureEach { if (name != 'template' && (name ==~ /(merge|package).*Assets/ || name.toLowerCase().contains('lint'))) dependsOn template }
+dependencies {
+  implementation 'androidx.core:core:1.13.1'
+  implementation 'com.android.tools.build:apksig:8.7.3'
+  testImplementation 'junit:junit:4.13.2'
+  testImplementation 'org.robolectric:robolectric:4.14.1'
+}

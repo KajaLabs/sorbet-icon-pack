@@ -1,0 +1,4 @@
+<resources>
+  <style name="Sorbet" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar"><item name="android:windowBackground">@color/page</item><item name="android:colorAccent">#7A63D2</item></style>
+  <color name="page">#F4F2FA</color>
+</resources>

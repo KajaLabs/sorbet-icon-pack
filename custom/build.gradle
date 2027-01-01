@@ -1,0 +1,9 @@
+// An empty icon pack with one slot per icon. The app fills it with the person's own version, signs it on the phone and installs it.
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+  namespace 'com.sorbet.iconpack.custom'
+  compileSdk 34
+  // This versionCode is a marker: the app replaces it with a rising number for every build.
+  defaultConfig { applicationId 'com.sorbet.iconpack.custom'; minSdk 26; targetSdk 34; versionCode 1987654321; versionName '1' }
+  signingConfigs { debug { def key = rootProject.file('debug.keystore'); if (key.exists()) { storeFile key; storePassword 'android'; keyAlias 'androiddebugkey'; keyPassword 'android' } } }
+}

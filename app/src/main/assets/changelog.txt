@@ -1,0 +1,105 @@
+# 5.32
+- Soft gradient: colours stay closer to each app's own colour
+- The app shows when Sorbet Gradient needs an update
+- Shorter text in the app
+# 5.31
+- Requests are now posted on GitHub
+- Removed the other ways to send a request
+- Updates now come from GitHub releases
+# 5.30
+- Updated the Weather icon
+# 5.29
+- Added Kaja
+# 5.28
+- Added Västtrafik and TikTok Lite
+- Updated the Tikkie icon
+# 5.27
+- Updated the ULTIMEA icon
+# 5.26
+- Updated the Maps, McDonald's and Shazam icons
+# 5.25
+- Updated the TwitchCon icon
+# 5.24
+- Updated the Teletekst and TwitchCon icons
+- Soft gradient: black backgrounds are now the same as in Sorbet
+# 5.23
+- Updated the VGZ icon
+# 5.22
+- Updated the Disney+ and Zekur icons
+# 5.21
+- Two themes: Sorbet and Soft gradient. Soft gradient is a separate version called Sorbet Gradient, which replaces My Sorbet
+- Removed all other adjustments, including icons you made yourself
+- Updated the Sorbet icon
+# 5.20
+- Added soft gradients, under Style
+- The Calendar icon shows today's date, if your launcher supports it
+# 5.19
+- New versions show up faster
+# 5.18
+- Added tabs: My apps, Other apps and Automatic
+# 5.17
+- Updated the Facebook, WeChat, Snapchat, Kwai, Weibo, QQ, Threads, Quora, Viber, LINE and imo icons
+- Updated the Amazon Shopping, OneDrive, Word, Excel, Copilot, Duolingo, Truecaller, UC Browser, PhonePe, SHEIN, Temu, Picsart, Flipkart, Zoom, Dropbox, Canva and Mercado Libre icons
+- Added an MX Player icon
+- Added support for Douyin
+# 5.16
+- Updated the Stash icon
+- Shortened the changelogs
+# 5.15
+- Updated the Google icons with a darker background
+- Updated the RAR icon
+# 5.14
+- Updated the JLab, Flightradar24, YT Studio, Authenticator, Wallet, ComfyLink, ZEKUR, Alexa, Phone Manager, Gemini, Videos, Photos and Meet icons
+- Updated the Polarsteps, Pinterest, rednote, VGZ, hollandsnieuwe, RAR, QR Scanner and Eventim NL icons
+- Black icons like Netflix, TikTok, Uber and X now share the same dark background
+- Possible fix for the Phone icon resetting after a restart
+# 5.13
+- Added a VGZ icon
+- Updated the FedEx, QR Scanner, Sound Connect and Eventim NL icons
+# 5.12
+- Added an "Add to requests" button for notes
+# 5.11
+- Search now only searches the tab you're on
+# 5.10
+- Updated the Amazon Shopping, Prime Video, Amazon Appstore, Amazon Photos, Amazon Seller and Fire TV icons
+# 5.9
+- Updated the Teletekst, My DHL, Epic Games, Steam Link, NOS and Discord icons
+# 5.8
+- Updated the Game Assistant, QR Scanner, Steam, Steam Link, Teletekst and MedGemak icons
+# 5.7
+- Added a list of your notes under Requests, where you can also remove them
+- Notes are cleared after you send a request or update the app. You can restore them for a day
+- Added a changelog page
+# 5.6
+- Updated the hollandsnieuwe, Liseberg, MijnDELTA, Prime Video, Rabobank, RAR and YouTube icons
+# 5.5
+- Updated the Angry Birds 2 and Discord icons
+# 5.4
+- Added in-app updates
+- Moved the Update icons button to Style, where it's called Use my changes
+# 5.3
+- Requests are now sent as a picture
+- You can now request a redraw of simple icons
+# 5.2
+- Copied requests now include app icons
+# 5.1
+- Added a Headroom icon
+- Added support for more versions of apps already in the pack
+# 5.0
+- Added over 11,000 icons
+- Added search
+# 4.0.1
+- Fixed logos disappearing in Night style and on similar backgrounds
+- Fixed a crash on Android 8
+# 4.0
+- You can now change the colour, size and tilt of icons, or use your own
+- Added icon requests
+# 3.1
+- Updated the Google and GIPHY icons
+- Added support for more Phone apps
+# 3.0
+- Updated 71 icons
+# 2.0
+- Updated 55 icons
+# 1.0
+- First version

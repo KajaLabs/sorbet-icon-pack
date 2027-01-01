@@ -1,0 +1,13 @@
+The library icons in this pack are based on:
+
+Lawnicons, by the Lawnchair contributors. Apache License 2.0.
+https://github.com/LawnchairLauncher/lawnicons
+Changed for this pack: line drawings were filled, thickened, resized and put on coloured backgrounds. App names come from the same project.
+
+Simple Icons. CC0 1.0.
+https://github.com/simple-icons/simple-icons
+Used for real brand logos.
+
+Font: Nunito, SIL Open Font License 1.1.
+
+App names and logos belong to their owners. This pack is not connected to or approved by them.

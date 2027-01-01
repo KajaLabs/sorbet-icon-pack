@@ -1,0 +1,18 @@
+*.keystore
+local.properties
+.gradle/
+build/
+__pycache__/
+
+# Written by icons/icons.py
+app/src/main/res/drawable/
+app/src/main/res/drawable-anydpi-v26/
+app/src/main/res/xml/appfilter.xml
+app/src/main/res/xml/drawable.xml
+app/src/main/assets/appfilter.xml
+app/src/main/assets/drawable.xml
+app/src/main/assets/icons.json
+app/src/main/assets/library.tsv
+library/res/
+custom/src/main/res/
+custom/src/main/assets/

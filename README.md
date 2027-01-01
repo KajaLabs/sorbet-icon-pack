@@ -44,9 +44,27 @@ For soft gradients, install Sorbet Gradient from the Style tab in the app and ch
 
 Use the Requests tab in the app, or [open a request here](https://github.com/KajaLabs/sorbet-icon-pack/issues/new?template=icon-request.yml).
 
+## Building
+
+Requires Python 3.10 or newer, JDK 17 and the Android SDK (API 34).
+
+```sh
+pip install -r icons/requirements.txt
+python3 icons/icons.py
+./gradlew :app:assembleDebug
+```
+
+The first two commands draw the icons. An app built this way is signed with another key, so it can't update an installed release.
+
+[STYLE.md](STYLE.md) describes how the icons are drawn.
+
 ## Credits
 
 [Lawnicons](https://github.com/LawnchairLauncher/lawnicons) (Apache 2.0) and [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0). App names and logos belong to their owners.
+
+## License
+
+[GPL-3.0](LICENSE)
 
 <br>
 
