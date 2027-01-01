@@ -1,0 +1,43 @@
+name: Release
+
+# Run by hand once a signed version is on the download branch.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: download
+          path: download
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+      - name: Check the app
+        working-directory: download
+        run: echo "$(jq -r .sha256 update.json)  $(jq -r .file update.json)" | sha256sum -c
+      - name: Publish the release
+        working-directory: download
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          name=$(jq -r .name update.json)
+          gh release create "v$name" "$(jq -r .file update.json)" update.json \
+            --repo "$GITHUB_REPOSITORY" --target main --title "Sorbet Icons $name" --notes-file notes.md
+      - name: Update the main page
+        run: |
+          cp -r download/main/. main/
+          cd main
+          git config user.name KajaLabs
+          git config user.email 375855733+KajaLabs@users.noreply.github.com
+          git add -A
+          git diff --cached --quiet || git commit -m "Sorbet Icons $(jq -r .name ../download/update.json)"
+          git push
