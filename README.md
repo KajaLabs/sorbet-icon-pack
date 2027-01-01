@@ -1,8 +1,17 @@
-# Sorbet Icons
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="art/wordmark-dark.svg"><img src="art/wordmark-light.svg" width="380" alt="Sorbet Icons"></picture>
 
 Pastel icon pack for Android launchers with over 11,000 icons.
 
-**[Download version 5.30](https://github.com/KajaLabs/sorbet-icon-pack/raw/main/sorbet-icons-5.30.apk)**
+[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FKajaLabs%2Fsorbet-icon-pack%2Fmain%2Fupdate.json&query=%24.name&style=flat-square&color=FF8FB8&labelColor=454C73&label=version)](https://github.com/KajaLabs/sorbet-icon-pack/raw/main/sorbet-icons-5.30.apk)
+![Android 8+](https://img.shields.io/badge/Android-8%2B-7FE6DF?style=flat-square&labelColor=454C73&logo=android&logoColor=white)
+![Icons](https://img.shields.io/badge/icons-11%2C000%2B-C3B5F7?style=flat-square&labelColor=454C73)
+[![Requests](https://img.shields.io/github/issues/KajaLabs/sorbet-icon-pack?style=flat-square&color=FFB070&labelColor=454C73&label=requests)](https://github.com/KajaLabs/sorbet-icon-pack/issues)
+
+[**Download version 5.30**](https://github.com/KajaLabs/sorbet-icon-pack/raw/main/sorbet-icons-5.30.apk)
+
+</div>
 
 ## Features
 
@@ -10,7 +19,7 @@ Pastel icon pack for Android launchers with over 11,000 icons.
 - Icon requests from inside the app, for missing icons or ones to redraw
 - In-app updates
 
-Over 180 icons are drawn for this pack. The rest are simpler and made automatically from open-source icon sets.
+Over 180 icons are drawn for this pack. The rest are simpler and made automatically from open-source icon sets. More drawn icons are added gradually.
 
 ## Install
 
@@ -21,6 +30,18 @@ Requires Android 8 or newer and a launcher that supports icon packs.
 
 For soft gradients, install Sorbet Gradient from the Style tab in the app and choose that instead.
 
+## Requests
+
+Use the Requests tab in the app, or [open a request here](https://github.com/KajaLabs/sorbet-icon-pack/issues/new?template=icon-request.yml).
+
 ## Credits
 
 [Lawnicons](https://github.com/LawnchairLauncher/lawnicons) (Apache 2.0) and [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0). App names and logos belong to their owners.
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/KajaLabs"><picture><source media="(prefers-color-scheme: dark)" srcset="art/kajalabs-dark.png"><img src="art/kajalabs-light.png" width="180" alt="KajaLabs"></picture></a>
+
+</div>

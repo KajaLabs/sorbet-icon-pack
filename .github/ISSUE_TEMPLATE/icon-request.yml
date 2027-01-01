@@ -1,0 +1,25 @@
+name: Icon request
+description: Ask for a missing icon or a change to one
+title: "Icon request: "
+body:
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Name and Play Store link.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request
+      options:
+        - Add a missing icon
+        - Redraw or change the icon
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: What to change, or a screenshot of the current icon.
