@@ -1,3 +1,3 @@
-- Requests are now posted on GitHub
-- Removed the other ways to send a request
-- Updates now come from GitHub releases
+- Soft gradient: colours stay closer to each app's own colour
+- The app shows when Sorbet Gradient needs an update
+- Shorter text in the app
