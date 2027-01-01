@@ -9,7 +9,7 @@ Pastel icon pack for Android launchers with over 11,000 icons.
 ![Icons](https://img.shields.io/badge/icons-11%2C000%2B-C3B5F7?style=flat-square&labelColor=454C73)
 [![Requests](https://img.shields.io/github/issues/KajaLabs/sorbet-icon-pack?style=flat-square&color=FFB070&labelColor=454C73&label=requests)](https://github.com/KajaLabs/sorbet-icon-pack/issues)
 
-[**Download version 5.31**](https://github.com/KajaLabs/sorbet-icon-pack/releases/download/v5.31/sorbet-icons-5.31.apk)
+[**Download version 5.32**](https://github.com/KajaLabs/sorbet-icon-pack/releases/download/v5.32/sorbet-icons-5.32.apk)
 
 <br>
 
