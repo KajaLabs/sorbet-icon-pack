@@ -1,0 +1,10 @@
+{
+  "version": 50,
+  "name": "5.30",
+  "file": "sorbet-icons-5.30.apk",
+  "size": 16413628,
+  "sha256": "5a1f565b58135596d12d2430cbb1a030a896e1b45c118be82a9e8254f90075fa",
+  "notes": [
+    "Updated the Weather icon"
+  ]
+}
