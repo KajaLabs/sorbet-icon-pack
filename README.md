@@ -4,12 +4,12 @@
 
 Pastel icon pack for Android launchers with over 11,000 icons.
 
-[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FKajaLabs%2Fsorbet-icon-pack%2Fmain%2Fupdate.json&query=%24.name&style=flat-square&color=FF8FB8&labelColor=454C73&label=version)](https://github.com/KajaLabs/sorbet-icon-pack/raw/main/sorbet-icons-5.30.apk)
+[![Version](https://img.shields.io/github/v/release/KajaLabs/sorbet-icon-pack?style=flat-square&color=FF8FB8&labelColor=454C73&label=version)](https://github.com/KajaLabs/sorbet-icon-pack/releases/latest)
 ![Android 8+](https://img.shields.io/badge/Android-8%2B-7FE6DF?style=flat-square&labelColor=454C73&logo=android&logoColor=white)
 ![Icons](https://img.shields.io/badge/icons-11%2C000%2B-C3B5F7?style=flat-square&labelColor=454C73)
 [![Requests](https://img.shields.io/github/issues/KajaLabs/sorbet-icon-pack?style=flat-square&color=FFB070&labelColor=454C73&label=requests)](https://github.com/KajaLabs/sorbet-icon-pack/issues)
 
-[**Download version 5.30**](https://github.com/KajaLabs/sorbet-icon-pack/raw/main/sorbet-icons-5.30.apk)
+[**Download version 5.31**](https://github.com/KajaLabs/sorbet-icon-pack/releases/download/v5.31/sorbet-icons-5.31.apk)
 
 <br>
 
