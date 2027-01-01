@@ -11,6 +11,16 @@ Pastel icon pack for Android launchers with over 11,000 icons.
 
 [**Download version 5.30**](https://github.com/KajaLabs/sorbet-icon-pack/raw/main/sorbet-icons-5.30.apk)
 
+<br>
+
+<img src="art/icons-sorbet.png" width="720" alt="24 icons in the Sorbet theme">
+
+Sorbet
+
+<img src="art/icons-gradient.png" width="720" alt="The same icons in the Soft gradient theme">
+
+Soft gradient
+
 </div>
 
 ## Features
