@@ -71,6 +71,7 @@ import set21; ICONS['ultimea']=set21.ULTIMEA
 import set22; ICONS['vasttrafik']=set22.VT_MARK; ICONS['tikkie']=set22.TIKKIE; ICONS['tiktok_lite']=set22.lite(ICONS['tiktok'])
 import set23; ICONS['kaja']=set23.KAJA
 import set24; ICONS['weather']=set24.WEATHER
+import set25; ICONS['files'],ICONS['my_files']=set25.FILES,set25.MY_FILES  # 5.33
 TILES_=['#535D87','#626D99','#F8FAFC']; bad_=[k for k,v in ICONS.items() if v[0][0][1] in TILES_ and k!='app_9292']   # STYLE.md, Palette
 if bad_: sys.exit('Old dark, slate or plain white background: '+', '.join(bad_))
 LABEL=json.loads((HERE/'apps.json').read_text())

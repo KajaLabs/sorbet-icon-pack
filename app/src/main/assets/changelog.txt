@@ -1,3 +1,5 @@
+# 5.33
+- Updated the Files and My Files icons
 # 5.32
 - Soft gradient: colours stay closer to each app's own colour
 - The app shows when Sorbet Gradient needs an update

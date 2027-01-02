@@ -2,7 +2,7 @@ plugins { id 'com.android.application' version '8.7.3' }
 android {
   namespace 'com.sorbet.iconpack'
   compileSdk 34
-  defaultConfig { applicationId 'com.sorbet.iconpack'; minSdk 26; targetSdk 34; versionCode((findProperty('testVersion') ?: '52') as int); versionName findProperty('testVersion') ? 'test' : '5.32'
+  defaultConfig { applicationId 'com.sorbet.iconpack'; minSdk 26; targetSdk 34; versionCode((findProperty('testVersion') ?: '53') as int); versionName findProperty('testVersion') ? 'test' : '5.33'
     buildConfigField 'String', 'UPDATES', '"' + (findProperty('testUpdates') ?: 'https://github.com/KajaLabs/sorbet-icon-pack/releases/latest/download/') + '"'
     buildConfigField 'String', 'ISSUES', '"https://github.com/KajaLabs/sorbet-icon-pack/issues/new"' }
   buildFeatures { buildConfig true }
