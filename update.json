@@ -1,12 +1,10 @@
 {
-  "version": 54,
-  "name": "5.34",
-  "file": "sorbet-icons-5.34.apk",
-  "size": 16541156,
-  "sha256": "949da1640ae8015d3b51b3b8ccf744d424296a23988fc71f27ba45e5a9a45f8b",
+  "version": 55,
+  "name": "5.35",
+  "file": "sorbet-icons-5.35.apk",
+  "size": 16571216,
+  "sha256": "2008517157f752eaadfeea4da3e6400bb7a8ad7a24f3aa8d19fd0a41f6bcd967",
   "notes": [
-    "Redrew AliExpress, Bitwarden, Contacts, Drive, Google One, Google TV, Lens, Messages, Outlook, Sheets and Teams",
-    "NS, My DHL, Pathé and Pathé Thuis are yellow now",
-    "83 icons have more room around them or are better centred"
+    "Better centring for 131 icons, such as Bitwarden and PostNL"
   ]
 }
