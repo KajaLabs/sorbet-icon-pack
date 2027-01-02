@@ -36,7 +36,8 @@ Picnic (already chunky), PayPal, Netflix, PostNL.
     - **Wide at the top, pointed at the bottom** (shield, heart, pin): down. **Pointing sideways** (play button, paper plane): towards the point.
     - **Standing on a base** (house, person, trophy): up, but only 70% of that. It may stand a little low.
     - **A word inside a shape is a second middle.** Take the point halfway between the word and the shape. PostNL went wrong without this: the shape was balanced, but the word hung to the right.
-    - `check_room.py` works all of this out, `check_room.py write` applies it. Then look at it small and with half-closed eyes: if it seems to lean or hang, the eye wins. TwitchCon was placed by eye.
+    - `check_room.py` works all of this out, `check_room.py write` applies it. Then look at it small and with half-closed eyes: if it seems to lean or hang, the eye wins. Icons placed by eye go in `STAY`: TwitchCon, Shop, SkyShowtime.
+    - **Words with a tail** (p, y, g): about 1.5 units lower than measured, or they float. Shop, SkyShowtime.
 
 ## Palette
 

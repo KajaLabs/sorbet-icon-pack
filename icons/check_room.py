@@ -16,7 +16,8 @@ if WRITE: SRC.write_text(re.sub(r'ROOM=\{.*\}','ROOM={}',SRC.read_text()))
 sys.path.insert(0,'.'); import icons as ICO
 A=ICO.ICONS; K=sorted(k for k in A if k!='pack_icon'); TMP=tempfile.mkdtemp()
 EDGE='angry_birds_2 listonic crayon amazon berichtenbox my_dhl jumbo facebook app_9292'.split()   # run off the edge on purpose
-STAY={'twitchcon':(0.875,54.0,57.5,54.0,57.5)}   # placed by eye with the user: never recalculated
+STAY={'twitchcon':(0.875,54.0,57.5,54.0,57.5),
+      'shop':(0.955,54.128,54.072,54.128,55.572),'skyshowtime':(0.9,54.687,53.917,54.0,55.5)}   # placed by eye with the user: never recalculated
 ONLY={'eventim':1}                      # only the first n shapes decide the middle: the star, not the flag
 P=lambda l:''.join(f'<path d="{a[0]}" '+(f'fill="none" stroke="{a[1]}" stroke-width="{a[2]}" stroke-linecap="round" stroke-linejoin="round"/>' if len(a)>2 and a[2] else f'fill="{a[1]}"/>') for a in l if a[0])
 JS="const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();await Promise.all(process.argv.slice(2).map(async f=>{const p=await b.newPage({viewport:{width:3240,height:500}});await p.goto('file://'+f);await p.screenshot({path:f.replace('html','png'),fullPage:true,omitBackground:true})}));await b.close()})()"
