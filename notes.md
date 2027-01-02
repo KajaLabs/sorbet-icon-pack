@@ -1,1 +1,3 @@
-- Updated the Files and My Files icons
+- Redrew AliExpress, Bitwarden, Contacts, Drive, Google One, Google TV, Lens, Messages, Outlook, Sheets and Teams
+- NS, My DHL, Pathé and Pathé Thuis are yellow now
+- 83 icons have more room around them or are better centred
