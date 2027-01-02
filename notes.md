@@ -1,3 +1,1 @@
-- Soft gradient: colours stay closer to each app's own colour
-- The app shows when Sorbet Gradient needs an update
-- Shorter text in the app
+- Updated the Files and My Files icons

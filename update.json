@@ -1,12 +1,10 @@
 {
-  "version": 52,
-  "name": "5.32",
-  "file": "sorbet-icons-5.32.apk",
-  "size": 16412948,
-  "sha256": "d6fedafa089beb582711ece27e637e93160c4c5dbecc9bd6c22b6d5868a6f7f5",
+  "version": 53,
+  "name": "5.33",
+  "file": "sorbet-icons-5.33.apk",
+  "size": 16413216,
+  "sha256": "4389e1eb0c2865435a10314cd9d30e3bd03f1b715a2959e880a5ee9d7c0782c7",
   "notes": [
-    "Soft gradient: colours stay closer to each app's own colour",
-    "The app shows when Sorbet Gradient needs an update",
-    "Shorter text in the app"
+    "Updated the Files and My Files icons"
   ]
 }
