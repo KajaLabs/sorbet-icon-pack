@@ -72,6 +72,7 @@ import set22; ICONS['vasttrafik']=set22.VT_MARK; ICONS['tikkie']=set22.TIKKIE; I
 import set23; ICONS['kaja']=set23.KAJA
 import set24; ICONS['weather']=set24.WEATHER
 import set25; ICONS['files'],ICONS['my_files']=set25.FILES,set25.MY_FILES  # 5.33
+import set26; set26.yellow(ICONS); ICONS.update(set26.N26); set26.room(ICONS)  # 5.34: the check of all icons
 TILES_=['#535D87','#626D99','#F8FAFC']; bad_=[k for k,v in ICONS.items() if v[0][0][1] in TILES_ and k!='app_9292']   # STYLE.md, Palette
 if bad_: sys.exit('Old dark, slate or plain white background: '+', '.join(bad_))
 LABEL=json.loads((HERE/'apps.json').read_text())
@@ -120,7 +121,7 @@ def af_days(af):
     return af.replace('</resources>',''.join(f'  <calendar component="ComponentInfo{{{c}}}" prefix="calendar_"/>\n' for c in LABEL['calendar']['components'])+'</resources>')
 FADES=300   # room in Sorbet Gradient for gradients
 # Brands whose real icon is a gradient: with soft gradients on, their background gets these colours instead of a shade of its own.
-FADE={'instagram':['#FFC689','#FF5C93','#9A7BE8'],'messenger':['#5AA2FF','#8A7BF2','#F57FC0'],'canva':['#4FC9DC','#7F8EF0','#A77BE6'],'picsart':['#5FC3E8','#9A84EC','#D873D0'],'shazam':['#5CC4FF','#4C8CF0'],
+FADE={'my_dhl':['#FFE49C','#FAC662'],'instagram':['#FFC689','#FF5C93','#9A7BE8'],'messenger':['#5AA2FF','#8A7BF2','#F57FC0'],'canva':['#4FC9DC','#7F8EF0','#A77BE6'],'picsart':['#5FC3E8','#9A84EC','#D873D0'],'shazam':['#5CC4FF','#4C8CF0'],
     'disney_plus':['#3AA2E2','#2A88CC','#2A6DB8'],'zekur':['#3BAEB8','#2A8593'],'vgz':set18.VGZ_FADE,'mcdonalds':['#F67F7C','#E25A66']} # calmer, so the light plus and dot stay clear
 def app_files(pub,af,dr):
     "What the app needs to draw icons, and the empty pack it fills in."

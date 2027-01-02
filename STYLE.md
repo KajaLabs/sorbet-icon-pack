@@ -28,6 +28,9 @@ Picnic (already chunky), PayPal, Netflix, PostNL.
 8. **Finished geometry.** Even gaps, aligned edges, centred, nothing touching or cropped by accident.
 9. **Same brand, same background.** Apps of one brand share the exact tile colour (Steam and Steam Link, NOS and Teletekst).
 10. **No almost-black tiles or screens.** The darkest blue is #454C73, and the colours on it are toned down.
+11. **Room on the outside.** At least 7.5 units between the drawing and the edge of the visible icon, rounded corners included. Only a background feature or a
+    deliberate choice may run off the edge (DHL's lines, Amazon's tape, the Facebook f, BerichtenBox, Jumbo).
+12. **Visually centred.** Go by where the weight is, not only by the outline: a tail, a badge or a dot pulls the measured middle away from what the eye sees.
 
 ## Palette
 
