@@ -1,10 +1,10 @@
 {
-  "version": 55,
-  "name": "5.35",
-  "file": "sorbet-icons-5.35.apk",
-  "size": 16571216,
-  "sha256": "2008517157f752eaadfeea4da3e6400bb7a8ad7a24f3aa8d19fd0a41f6bcd967",
+  "version": 56,
+  "name": "5.36",
+  "file": "sorbet-icons-5.36.apk",
+  "size": 16571296,
+  "sha256": "cba1283a8d46a8b66c4bb0aeb34c9ab335a06d6b728ae27d22c9a667175167ff",
   "notes": [
-    "Better centring for 131 icons, such as Bitwarden and PostNL"
+    "Moved Shop and SkyShowtime down a little"
   ]
 }

@@ -1,1 +1,1 @@
-- Better centring for 131 icons, such as Bitwarden and PostNL
+- Moved Shop and SkyShowtime down a little
