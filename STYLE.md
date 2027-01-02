@@ -30,7 +30,13 @@ Picnic (already chunky), PayPal, Netflix, PostNL.
 10. **No almost-black tiles or screens.** The darkest blue is #454C73, and the colours on it are toned down.
 11. **Room on the outside.** At least 7.5 units between the drawing and the edge of the visible icon, rounded corners included. Only a background feature or a
     deliberate choice may run off the edge (DHL's lines, Amazon's tape, the Facebook f, BerichtenBox, Jumbo).
-12. **Visually centred.** Go by where the weight is, not only by the outline: a tail, a badge or a dot pulls the measured middle away from what the eye sees.
+12. **Visually centred.** Place the icon between the middle of its box and its visual weight, never all the way at the weight.
+    - **Weight** is the average of three points: the centre of mass, the centre of the shape stretched around it, and the centre of the circle around it. Holes count as solid (Bitwarden's open half), pale parts count less.
+    - **How far:** 60% of the way, 45% for loose shapes such as words and lines. Never more than 2.4 units. Measured in 361 store icons: designers who move a logo go about half the way. All the way was the worst guess of all.
+    - **Wide at the top, pointed at the bottom** (shield, heart, pin): down. **Pointing sideways** (play button, paper plane): towards the point.
+    - **Standing on a base** (house, person, trophy): up, but only 70% of that. It may stand a little low.
+    - **A word inside a shape is a second middle.** Take the point halfway between the word and the shape. PostNL went wrong without this: the shape was balanced, but the word hung to the right.
+    - `check_room.py` works all of this out, `check_room.py write` applies it. Then look at it small and with half-closed eyes: if it seems to lean or hang, the eye wins. TwitchCon was placed by eye.
 
 ## Palette
 
@@ -56,6 +62,7 @@ The background is the brand's own colour, softened to the nearest one here. Only
 
 ## Checks
 
+- Equal room around the mass, and nothing closer to the edge than rule 11 allows?
 - Next to BerichtenBox, does it look like the same set?
 - Next to the real icon, is it clearly the same app, without looking like a pastel filter over it?
 - Clear at 48 px, with the label covered?

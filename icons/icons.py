@@ -114,8 +114,8 @@ def library(pub):
 LIB=400     # room in Sorbet Gradient for library icons of the apps on the phone
 def days():
     "The calendar icon for every day of the month: the same drawing with another number."
-    bg,fg=ICONS['calendar']; assert fg[-1][0]==text('14',54,62.5,18),'the number must be the last shape'
-    return [(f'calendar_{d}',bg,[*fg[:-1],(text(str(d),54,62.5,18),*fg[-1][1:])]) for d in range(1,32)]
+    bg,fg=ICONS['calendar']; num=lambda d:set26.place('calendar',text(str(d),54,62.5,18)); assert fg[-1][0]==num(14),'the number must be the last shape'
+    return [(f'calendar_{d}',bg,[*fg[:-1],(num(d),*fg[-1][1:])]) for d in range(1,32)]
 def af_days(af):
     "Tells launchers that can do it to pick the drawing of today's date. The others keep using the normal one."
     return af.replace('</resources>',''.join(f'  <calendar component="ComponentInfo{{{c}}}" prefix="calendar_"/>\n' for c in LABEL['calendar']['components'])+'</resources>')
